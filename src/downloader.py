@@ -11,6 +11,7 @@ import time
 ehri_terms_query_end = """\"){
       items {
         id
+        ark
         identifier
         links {
           targets {
@@ -39,6 +40,7 @@ ehri_terms_query_middle = """\") {
 ehri_historical_query_end = """\") {
       items {
           id
+          ark
           identifier
           description {
             languageCode
@@ -131,6 +133,7 @@ ehri_links_end = """\") {
 ehri_holdings_end = """\") {
     items {
       id
+      ark
       type
       identifier
       otherIdentifiers
@@ -196,6 +199,7 @@ ehri_holdings_end = """\") {
 ehri_repositories_end = """\") {
     items {
       id
+      ark
       type
       identifier
       latitude
@@ -257,6 +261,7 @@ ehri_repositories_end = """\") {
 ehri_countries_end = """\") {
     items {
       id
+      ark
       type
       identifier
       name
