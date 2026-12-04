@@ -183,6 +183,18 @@ ehri_holdings_end = """\") {
       repository {
         id
       }
+      creators: connected(accessPointType: [creator], direction: outgoing) {
+        item {
+          id
+          type
+        }
+      }
+      subjects: connected(accessPointType: [subject, person, corporateBody, family, place], direction: outgoing) {
+        item {
+          id
+          type
+        }
+      }
     }
     pageInfo {
       hasPreviousPage
