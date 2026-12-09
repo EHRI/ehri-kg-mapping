@@ -49,6 +49,7 @@ ehri_historical_query_end = """\") {
             dates {
               startDate
               endDate
+              edtf
             }
             lastName
             firstName
@@ -149,6 +150,7 @@ ehri_holdings_end = """\") {
         dates {
           startDate
           endDate
+          edtf
         }
         archivistNote
         archivalHistory
