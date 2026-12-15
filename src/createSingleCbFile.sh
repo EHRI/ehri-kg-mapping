@@ -14,3 +14,4 @@ sed -i "1i\@prefix ehri_activity: <http://lod.ehri-project-test.eu/activities/> 
 sed -i "1i\@prefix ehri_families: <http://lod.ehri-project-test.eu/vocabularies/ehri-families/> ." cb.ttl
 sed -i "1i\@prefix ehri_vocabularies: <http://lod.ehri-project-test.eu/vocabularies/> ." cb.ttl
 sed -i "1i\@prefix rico: <https://www.ica.org/standards/RiC/ontology#> ." cb.ttl
+sed -i "1i\@prefix loc: <http://id.loc.gov/datatypes/> ." cb.ttl

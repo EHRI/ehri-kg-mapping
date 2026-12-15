@@ -18,3 +18,4 @@ sed -i "1i\@prefix owl:    <http://www.w3.org/2002/07/owl#> ." holdings.ttl
 sed -i "1i\@prefix rico: <https://www.ica.org/standards/RiC/ontology#> ." holdings.ttl
 sed -i "1i\@prefix ric_rst: <https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#> ." holdings.ttl
 sed -i "1i\@prefix ehri_rst: <http://lod.ehri-project-test.eu/vocabularies/recordSetTypes#> ." holdings.ttl
+sed -i "1i\@prefix loc: <http://id.loc.gov/datatypes/> ." holdings.ttl
