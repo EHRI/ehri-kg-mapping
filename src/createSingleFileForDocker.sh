@@ -52,6 +52,7 @@ sed -i "1i\@prefix skos:    <http://www.w3.org/2004/02/skos/core#> ." all.ttl
 sed -i "1i\@prefix sem:     <http://semanticweb.cs.vu.nl/2009/11/sem/> ." all.ttl
 sed -i "1i\@prefix foaf:    <http://xmlns.com/foaf/0.1/> ." all.ttl
 sed -i "1i\@prefix dc:      <http://purl.org/dc/elements/1.1/> ." all.ttl
+sed -i "1i\@prefix loc:     <http://id.loc.gov/datatypes/> ." all.ttl
 
 # Fixes some problems with the data
 sed -i "s/<empty>>/empty>/g" all.ttl

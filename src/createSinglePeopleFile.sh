@@ -12,3 +12,4 @@ sed -i "1i\@prefix ehri_legal_status: <http://lod.ehri-project-test.eu/legalStat
 sed -i "1i\@prefix ehri_mandate: <http://lod.ehri-project-test.eu/mandates/> ." people.ttl
 sed -i "1i\@prefix ehri_activity: <http://lod.ehri-project-test.eu/activities/> ." people.ttl
 sed -i "1i\@prefix rico: <https://www.ica.org/standards/RiC/ontology#> ." people.ttl
+sed -i "1i\@prefix loc: <http://id.loc.gov/datatypes/> ." people.ttl
