@@ -21,6 +21,7 @@ echo "Removing folders..."
 
 rm -rf camps
 rm -rf cb
+rm -rf fm
 rm -rf countries
 rm -rf ghettos
 rm -rf holdings

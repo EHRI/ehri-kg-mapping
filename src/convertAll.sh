@@ -31,6 +31,9 @@ python createShExMLFilesForPeople.py people
 echo "Converting corporate bodies..."
 python createShExMLFilesForCb.py cb
 
+echo "Converting families..."
+python createShExMLFilesForCb.py fm
+
 echo "Converting camps..."
 python createShExMLFilesForCamps.py camps
 
