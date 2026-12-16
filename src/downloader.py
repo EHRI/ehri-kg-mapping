@@ -198,7 +198,7 @@ ehri_holdings_end = """\") {
           type
         }
       }
-      subjects: connected(accessPointType: [subject, person, corporateBody, family, place], direction: outgoing) {
+      subjects: connected(accessPointType: [subject, person, corporateBody, family, place, genre], direction: outgoing) {
         item {
           id
           type
