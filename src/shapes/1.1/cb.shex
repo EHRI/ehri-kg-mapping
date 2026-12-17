@@ -2,7 +2,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ehri: <http://lod.ehri-project-test.eu/ontology#>
 PREFIX ehri_units: <http://lod.ehri-project-test.eu/units/>
 PREFIX ehri_cb: <http://lod.ehri-project-test.eu/vocabularies/ehri-cb/>
-PREFIX ehri_families: <http://lod.ehri-project-test.eu/vocabularies/ehri-families/>
+PREFIX ehri_fm: <http://lod.ehri-project-test.eu/vocabularies/ehri-fm/>
 PREFIX ehri_other_name: <http://lod.ehri-project-test.eu/otherNames/>
 PREFIX ehri_parallel_name: <http://lod.ehri-project-test.eu/parallelNames/>
 PREFIX ehri_dates: <http://lod.ehri-project-test.eu/dates/>
@@ -30,7 +30,7 @@ ehri:CBAndFamily IRI {
 	rico:generalDescription rdf:langString ? ;
 }
 ehri:Link IRI {
-	rico:hasOrHadSubject [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:hasOrHadSubject [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:LinkInverse IRI {
 	rico:isOrWasSubjectOf [ ehri_units:~ ]  ;
@@ -38,42 +38,42 @@ ehri:LinkInverse IRI {
 ehri:AgentOtherName IRI {
 	rdf:type [ ehri:AlternateAgentName ] ;
 	rico:name xsd:string  ;
-	rico:isOrWasAgentNameOf [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isOrWasAgentNameOf [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:AgentParallelName IRI {
 	rdf:type [ ehri:ParallelAgentName ] ;
 	rico:name xsd:string  ;
-	rico:isOrWasAgentNameOf [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isOrWasAgentNameOf [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:CBBeginningDate IRI {
 	rdf:type [ rico:Date ] ;
 	rico:normalizedDateValue Literal ;
-	rico:isBeginningDateOf [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isBeginningDateOf [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:CBEndDate IRI {
 	rdf:type [ rico:Date ] ;
 	rico:normalizedDateValue Literal ;
-	rico:isEndDateOf [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isEndDateOf [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:AuthorityLegalStatus IRI {
 	rdf:type [ rico:LegalStatus ] ;
 	rico:generalDescription rdf:langString ;
-	rico:isOrWasLegalStatusOf [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isOrWasLegalStatusOf [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:AuthorityOccupation IRI {
 	rdf:type [ rico:Activity ] ;
 	rico:hasActivityType [ rico:OccupationType ] ;
 	rico:generalDescription rdf:langString ;
-	rico:isOrWasPerformedBy [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isOrWasPerformedBy [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:AuthorityFunction IRI {
 	rdf:type [ rico:Activity ] ;
 	rico:hasActivityType [ ehri:FunctionType ] ;
 	rico:generalDescription rdf:langString ;
-	rico:isOrWasPerformedBy [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:isOrWasPerformedBy [ ehri_cb:~ ehri_fm:~ ]  ;
 }
 ehri:AuthorityMandate IRI {
 	rdf:type [ rico:Mandate ] ;
 	rico:generalDescription rdf:langString ;
-	rico:authorizes [ ehri_cb:~ ehri_families:~ ]  ;
+	rico:authorizes [ ehri_cb:~ ehri_fm:~ ]  ;
 }
