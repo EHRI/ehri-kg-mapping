@@ -1,8 +1,10 @@
 #!/bin/bash
 
+shexml_version="v0.7.1"
+
 if [ ! -f shexml.jar ]; then
     echo "Downloading ShExML..."
-    curl -L https://github.com/herminiogg/ShExML/releases/download/v0.6.1/ShExML-v0.6.1.jar -o shexml.jar
+    curl -L https://github.com/herminiogg/ShExML/releases/download/${shexml_version}/ShExML-${shexml_version}.jar -o shexml.jar
 fi
 
 echo "Creating working folders..."
