@@ -60,6 +60,9 @@ sh createSinglePeopleFile.sh
 echo "Mixing all the corporate bodies in a single big Turtle file..."
 sh createSingleCbFile.sh
 
+echo "Mixing all the families bodies in a single big Turtle file..."
+sh createSingleFmFile.sh
+
 echo "Mixing all the camps in a single big Turtle file..."
 sh createSingleCampsFile.sh
 

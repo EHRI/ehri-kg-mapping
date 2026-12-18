@@ -23,7 +23,8 @@ def call_shexml(i, output_filename):
 def convert_to_rdf(i, created_files, folder):
     index = created_files.index(i)
     total = str(len(created_files))
-    output_filename = "./shexmlOutputCb/" + folder + "_" + str(index + 1) + ".ttl"
+    suffix = folder.title()
+    output_filename = "./shexmlOutput" + suffix + "/" + folder + "_" + str(index + 1) + ".ttl"
     content_filename = "./" + folder + "/" + folder + "_" + str(index + 1) + ".json"
     print("Mapping file " + str(index + 1) + " of " + total + " in " + output_filename)
     if os.path.isfile(output_filename):
@@ -36,6 +37,7 @@ def convert_to_rdf(i, created_files, folder):
 if __name__ == '__main__':
 
     folder = sys.argv[1]
+    suffix = folder.title()
     parallel = sys.argv[2] if len(sys.argv) > 2 else None
 
     print("Creating ShExML files for terms in folder: " + folder)
@@ -45,10 +47,10 @@ if __name__ == '__main__':
     index = 0
     for i in os.scandir(folder):
         filename = folder + "_" + str(index + 1) + ".shexml"
-        f = open("./shexmlRulesCb/" + filename, "w")
+        f = open("./shexmlRules" + suffix + "/" + filename, "w")
         f.write(shexml_first_part + folder + "/" + folder + "_" + str(index + 1) + shexml_second_part)
         f.close()
-        created_files.append("./shexmlRulesCb/" + filename)
+        created_files.append("./shexmlRules" + suffix + "/" + filename)
         print("Created file " + filename)
         index += 1
 
