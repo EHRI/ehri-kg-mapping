@@ -4,7 +4,7 @@ sed -i 's/@prefix.*//g' fm.ttl
 sed -i "1i\@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> ." fm.ttl
 sed -i "1i\@prefix ehri: <http://lod.ehri-project-test.eu/ontology#> ." fm.ttl
 sed -i "1i\@prefix ehri_units: <http://lod.ehri-project-test.eu/units/> ." fm.ttl
-sed -i "1i\@prefix ehri_cb: <http://lod.ehri-project-test.eu/vocabularies/ehri-fm/> ." fm.ttl
+sed -i "1i\@prefix ehri_cb: <http://lod.ehri-project-test.eu/vocabularies/ehri-cb/> ." fm.ttl
 sed -i "1i\@prefix ehri_other_name: <http://lod.ehri-project-test.eu/otherNames/> ." fm.ttl
 sed -i "1i\@prefix ehri_parallel_name: <http://lod.ehri-project-test.eu/parallelNames/> ." fm.ttl
 sed -i "1i\@prefix ehri_dates: <http://lod.ehri-project-test.eu/dates/> ." fm.ttl
