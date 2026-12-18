@@ -384,6 +384,10 @@ if __name__ == '__main__':
     query_start = ehri_historical_query_start + "ehri_cb" + ehri_historical_query_middle
     download_from_graphql("cb", grapql_url, query_start, ehri_historical_query_end, wait_seconds)
 
+    print("Downloading EHRI families...")
+    query_start = ehri_historical_query_start + "ehri_fm" + ehri_historical_query_middle
+    download_from_graphql("fm", grapql_url, query_start, ehri_historical_query_end, wait_seconds)
+
     print("Downloading EHRI links...")
     query_start = ehri_links_start
     download_from_graphql("links", grapql_url, query_start, ehri_links_end, wait_seconds)
