@@ -161,7 +161,7 @@ Person,http://lod.ehri-project-test.eu/vocabularies/ehri-pers/{identifier},,Subj
 ,structure,ehri:structureOrGenealogy,Literal,ehri:Person,AuthoritativeSet @ EHRI GraphQL API
 ,generalContext,rico:generalDescription,Literal,rico:Person,AuthoritativeSet @ EHRI GraphQL API
 ,id,rico:isOrWasSubjectOf,IRI (as ehri_units:_),rico:RecordSet,AuthoritativeSet @ EHRI GraphQL API
-Family,http://lod.ehri-project-test.eu/vocabularies/ehri-families/{identifier},,Subject,,DocumentaryUnits @ EHRI GraphQL API
+Family,http://lod.ehri-project-test.eu/vocabularies/ehri-fm/{identifier},,Subject,,DocumentaryUnits @ EHRI GraphQL API
 ,name,rico:name,Literal,rico:Family,AuthoritativeSet @ EHRI GraphQL API
 ,biographicalHistory,rico:history,Literal,rico:Family,AuthoritativeSet @ EHRI GraphQL API
 ,otherFormsOfName,rico:hasOrHadAgentName,IRI -> AgentOtherFormName,rico:Family,AuthoritativeSet @ EHRI GraphQL API
