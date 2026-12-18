@@ -42,6 +42,7 @@ src/ehri-camps.ttl
 src/ehri-ghettos.ttl
 src/people.ttl
 src/cb.ttl
+src/fm.ttl
 src/links.ttl
 src/all.ttl
 src/allWithExtras.ttl
