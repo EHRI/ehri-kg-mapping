@@ -6,6 +6,7 @@ rm all.ttl
 rm allWithExtras.ttl
 rm camps.ttl
 rm cb.ttl
+rm fm.ttl
 rm countries.ttl
 rm ehri-terms.ttl
 rm ehri-camps.ttl

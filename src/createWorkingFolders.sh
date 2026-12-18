@@ -22,6 +22,8 @@ mkdir cb
 mkdir shexmlOutputCb
 mkdir shexmlRulesCb
 mkdir fm
+mkdir shexmlOutputFm
+mkdir shexmlRulesFm
 mkdir links
 mkdir shexmlOutputLinks
 mkdir shexmlRulesLinks

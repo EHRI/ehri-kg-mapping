@@ -26,6 +26,8 @@ src/shexmlOutputPeople/*
 src/shexmlRulesPeople/*
 src/shexmlOutputCb/*
 src/shexmlRulesCb/*
+src/shexmlOutputFm/*
+src/shexmlRulesFm/*
 src/shexmlOutputLinks/*
 src/shexmlRulesLinks/*
 src/holdings.ttl
